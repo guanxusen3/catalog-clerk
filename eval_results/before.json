@@ -1,0 +1,271 @@
+{
+  "label": "before",
+  "change": null,
+  "weights": {
+    "semantic": 0.45,
+    "keyword": 0.55,
+    "exact_bonus": 0.25,
+    "both_bonus": 0.15,
+    "auto_threshold": 0.72,
+    "auto_margin": 0.12,
+    "min_score": 0.35
+  },
+  "hits": 13,
+  "total": 20,
+  "failing_queries": [
+    "elcb",
+    "hard hat with vents",
+    "rust loosener can",
+    "disposable hand protection",
+    "fluorescent worker jacket",
+    "spike arrestor for switchboard",
+    "dynabolt"
+  ],
+  "failures": [
+    {
+      "query": "elcb",
+      "expected_id": "P-0026",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "hard hat with vents",
+      "expected_id": "P-0049",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "rust loosener can",
+      "expected_id": "P-0055",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "disposable hand protection",
+      "expected_id": "P-0050",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected_id": "P-0052",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected_id": "P-0029",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "dynabolt",
+      "expected_id": "P-0007",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    }
+  ],
+  "rows": [
+    {
+      "query": "hex bolt m12 50",
+      "expected_id": "P-0001",
+      "top_id": "P-0001",
+      "top_name": "Hex Bolt M12 x 50mm",
+      "top_score": 0.86,
+      "status": "needs_clarification",
+      "hit": true
+    },
+    {
+      "query": "FST-HB-M12X50",
+      "expected_id": "P-0001",
+      "top_id": "P-0001",
+      "top_name": "Hex Bolt M12 x 50mm",
+      "top_score": 1.1076,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "18 watt led panel",
+      "expected_id": "P-0032",
+      "top_id": "P-0032",
+      "top_name": "LED Panel Light 18W",
+      "top_score": 0.8665,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "heavy duty galvanised hex bolt m12",
+      "expected_id": "P-0002",
+      "top_id": "P-0002",
+      "top_name": "Hex Bolt M12 x 50mm HD",
+      "top_score": 0.7097,
+      "status": "needs_clarification",
+      "hit": true
+    },
+    {
+      "query": "CBL-PVC-25",
+      "expected_id": "P-0011",
+      "top_id": "P-0011",
+      "top_name": "PVC Cable 2.5mm",
+      "top_score": 1.1807,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "mcb 63 amp c curve",
+      "expected_id": "P-0024",
+      "top_id": "P-0024",
+      "top_name": "MCB 63A Curve C",
+      "top_score": 0.8932,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "armoured cable 6mm",
+      "expected_id": "P-0022",
+      "top_id": "P-0022",
+      "top_name": "Armoured Cable 6.0mm",
+      "top_score": 0.9682,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "brass cable gland pg16",
+      "expected_id": "P-0018",
+      "top_id": "P-0018",
+      "top_name": "Cable Gland PG16",
+      "top_score": 0.9659,
+      "status": "needs_clarification",
+      "hit": true
+    },
+    {
+      "query": "TORQMAX",
+      "expected_id": "P-0043",
+      "top_id": "P-0043",
+      "top_name": "Torque Wrench 1/2 inch Drive 40-210Nm",
+      "top_score": 0.8842,
+      "status": "needs_clarification",
+      "hit": true
+    },
+    {
+      "query": "wd40",
+      "expected_id": "P-0055",
+      "top_id": "P-0055",
+      "top_name": "WD-40/400ML",
+      "top_score": 0.4675,
+      "status": "needs_clarification",
+      "hit": true
+    },
+    {
+      "query": "elcb",
+      "expected_id": "P-0026",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "hard hat with vents",
+      "expected_id": "P-0049",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "rust loosener can",
+      "expected_id": "P-0055",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "disposable hand protection",
+      "expected_id": "P-0050",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected_id": "P-0052",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected_id": "P-0029",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "dynabolt",
+      "expected_id": "P-0007",
+      "top_id": null,
+      "top_name": null,
+      "top_score": null,
+      "status": "no_results",
+      "hit": false
+    },
+    {
+      "query": "tape measure 5m",
+      "expected_id": "P-0041",
+      "top_id": "P-0041",
+      "top_name": "Measuring Tape 5m",
+      "top_score": 0.8693,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "8 way distribution board",
+      "expected_id": "P-0028",
+      "top_id": "P-0028",
+      "top_name": "Distribution Board 8 Way SPN",
+      "top_score": 0.9659,
+      "status": "selected",
+      "hit": true
+    },
+    {
+      "query": "steel toe boots size 7",
+      "expected_id": "P-0053",
+      "top_id": "P-0053",
+      "top_name": "Safety Boots Size 7",
+      "top_score": 0.8005,
+      "status": "selected",
+      "hit": true
+    }
+  ]
+}

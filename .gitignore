@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+_four.py
+Taskdoc.txt
+WORKFLOW.md
+

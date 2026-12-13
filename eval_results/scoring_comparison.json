@@ -1,0 +1,1378 @@
+{
+  "purpose": "Extra comparisons for the write-up. The agent still uses the live weights in services/search.py. The required one-change eval is eval_results/before.json and after.json.",
+  "live_formula": "semantic 0.45, keyword 0.55, min_score 0.35, auto_threshold 0.72, auto_margin 0.12",
+  "weight_pairs": [
+    {
+      "weights": {
+        "semantic": 0.35,
+        "keyword": 0.65,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.55,
+        "keyword": 0.45,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.65,
+        "keyword": 0.35,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 12,
+      "total": 20,
+      "failing_queries": [
+        "wd40",
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 4,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 8,
+      "no_results_queries": [
+        "wd40",
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    }
+  ],
+  "min_score_on_live_formula": [
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.0
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 4,
+      "ask_wrong_details": [
+        {
+          "query": "hard hat with vents",
+          "expected_id": "P-0049",
+          "top_id": "P-0051",
+          "top_name": "Safety Goggles Clear",
+          "top_score": 0.0925
+        },
+        {
+          "query": "rust loosener can",
+          "expected_id": "P-0055",
+          "top_id": "P-0061",
+          "top_name": "Gate Valve 50mm",
+          "top_score": 0.0166
+        },
+        {
+          "query": "disposable hand protection",
+          "expected_id": "P-0050",
+          "top_id": "P-0029",
+          "top_name": "Surge Protection Device Type 2 40kA",
+          "top_score": 0.2711
+        },
+        {
+          "query": "spike arrestor for switchboard",
+          "expected_id": "P-0029",
+          "top_id": "P-0009",
+          "top_name": "Hex Bolt M16 x 80mm",
+          "top_score": 0.0767
+        }
+      ],
+      "no_results": 3,
+      "no_results_queries": [
+        "elcb",
+        "fluorescent worker jacket",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.15
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 1,
+      "ask_wrong_details": [
+        {
+          "query": "disposable hand protection",
+          "expected_id": "P-0050",
+          "top_id": "P-0029",
+          "top_name": "Surge Protection Device Type 2 40kA",
+          "top_score": 0.2711
+        }
+      ],
+      "no_results": 6,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.25
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 1,
+      "ask_wrong_details": [
+        {
+          "query": "disposable hand protection",
+          "expected_id": "P-0050",
+          "top_id": "P-0029",
+          "top_name": "Surge Protection Device Type 2 40kA",
+          "top_score": 0.2711
+        }
+      ],
+      "no_results": 6,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.45
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.5
+      },
+      "top1_hits": 12,
+      "total": 20,
+      "failing_queries": [
+        "wd40",
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 4,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 8,
+      "no_results_queries": [
+        "wd40",
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    }
+  ],
+  "min_score_on_second_formula": [
+    {
+      "weights": {
+        "semantic": 0.65,
+        "keyword": 0.35,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.15
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 1,
+      "ask_wrong_details": [
+        {
+          "query": "disposable hand protection",
+          "expected_id": "P-0050",
+          "top_id": "P-0029",
+          "top_name": "Surge Protection Device Type 2 40kA",
+          "top_score": 0.2435
+        }
+      ],
+      "no_results": 6,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.65,
+        "keyword": 0.35,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 12,
+      "total": 20,
+      "failing_queries": [
+        "wd40",
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 4,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 8,
+      "no_results_queries": [
+        "wd40",
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    }
+  ],
+  "auto_threshold_with_margin_0_12": [
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.5,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 9,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "heavy duty galvanised hex bolt m12",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 4,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.6,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 9,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "heavy duty galvanised hex bolt m12",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 4,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.8,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.9,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 4,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "CBL-PVC-25",
+        "armoured cable 6mm",
+        "8 way distribution board"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 9,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "18 watt led panel",
+        "heavy duty galvanised hex bolt m12",
+        "mcb 63 amp c curve",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40",
+        "tape measure 5m",
+        "steel toe boots size 7"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    }
+  ],
+  "auto_margin_with_threshold_0_72": [
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.0,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 11,
+      "auto_right_queries": [
+        "hex bolt m12 50",
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 2,
+      "ask_right_queries": [
+        "heavy duty galvanised hex bolt m12",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.05,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 10,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 3,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.12,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 8,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "18 watt led panel",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 5,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    },
+    {
+      "weights": {
+        "semantic": 0.45,
+        "keyword": 0.55,
+        "exact_bonus": 0.25,
+        "both_bonus": 0.15,
+        "auto_threshold": 0.72,
+        "auto_margin": 0.2,
+        "min_score": 0.35
+      },
+      "top1_hits": 13,
+      "total": 20,
+      "failing_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ],
+      "auto_right": 7,
+      "auto_right_queries": [
+        "FST-HB-M12X50",
+        "CBL-PVC-25",
+        "mcb 63 amp c curve",
+        "armoured cable 6mm",
+        "tape measure 5m",
+        "8 way distribution board",
+        "steel toe boots size 7"
+      ],
+      "auto_wrong": 0,
+      "auto_wrong_details": [],
+      "ask_right": 6,
+      "ask_right_queries": [
+        "hex bolt m12 50",
+        "18 watt led panel",
+        "heavy duty galvanised hex bolt m12",
+        "brass cable gland pg16",
+        "TORQMAX",
+        "wd40"
+      ],
+      "ask_wrong": 0,
+      "ask_wrong_details": [],
+      "no_results": 7,
+      "no_results_queries": [
+        "elcb",
+        "hard hat with vents",
+        "rust loosener can",
+        "disposable hand protection",
+        "fluorescent worker jacket",
+        "spike arrestor for switchboard",
+        "dynabolt"
+      ]
+    }
+  ],
+  "examples_live_formula": [
+    {
+      "query": "hex bolt",
+      "status": "needs_clarification",
+      "message": "Which product do you mean?\n1. Hex Bolt M16 x 80mm (FST-HB-M16X80)\n2. Hex Bolt M12 x 50mm (FST-HB-M12X50)\n3. Hex Bolt M10 x 40mm (FST-HB-M10X40)\n4. Hex Bolt M12 x 50mm HD (FST-HB-M12X50-HD)",
+      "top3_before_min_score": [
+        {
+          "id": "P-0009",
+          "name": "Hex Bolt M16 x 80mm",
+          "score": 0.8904
+        },
+        {
+          "id": "P-0001",
+          "name": "Hex Bolt M12 x 50mm",
+          "score": 0.8831
+        },
+        {
+          "id": "P-0003",
+          "name": "Hex Bolt M10 x 40mm",
+          "score": 0.8738
+        }
+      ]
+    },
+    {
+      "query": "hex bolt m12 50",
+      "status": "needs_clarification",
+      "message": "Which product do you mean?\n1. Hex Bolt M12 x 50mm (FST-HB-M12X50)\n2. Hex Bolt M12 x 50mm HD (FST-HB-M12X50-HD)\n3. Hex Nut M12 (FST-HN-M12)",
+      "top3_before_min_score": [
+        {
+          "id": "P-0001",
+          "name": "Hex Bolt M12 x 50mm",
+          "score": 0.86
+        },
+        {
+          "id": "P-0002",
+          "name": "Hex Bolt M12 x 50mm HD",
+          "score": 0.8419
+        },
+        {
+          "id": "P-0004",
+          "name": "Hex Nut M12",
+          "score": 0.6439
+        }
+      ]
+    },
+    {
+      "query": "wd40",
+      "status": "needs_clarification",
+      "message": "Did you mean WD-40/400ML (Multi Purpose Lubricant Spray)?",
+      "top3_before_min_score": [
+        {
+          "id": "P-0055",
+          "name": "WD-40/400ML",
+          "score": 0.4675
+        },
+        {
+          "id": "P-0003",
+          "name": "Hex Bolt M10 x 40mm",
+          "score": 0.1833
+        },
+        {
+          "id": "P-0013",
+          "name": "Armoured Cable 4.0mm",
+          "score": 0.1833
+        }
+      ]
+    },
+    {
+      "query": "disposable hand protection",
+      "status": "no_results",
+      "message": "No product matched. Try the code printed on the item, or a shorter name. Categories include Adhesives & Sealants, Cables & Wiring, Circuit Protection, Electrical, Electricals.",
+      "top3_before_min_score": [
+        {
+          "id": "P-0029",
+          "name": "Surge Protection Device Type 2 40kA",
+          "score": 0.2711
+        }
+      ]
+    }
+  ],
+  "examples_second_formula": [
+    {
+      "query": "hex bolt",
+      "status": "needs_clarification",
+      "message": "Which product do you mean?\n1. Hex Bolt M16 x 80mm (FST-HB-M16X80)\n2. Hex Bolt M12 x 50mm (FST-HB-M12X50)\n3. Hex Bolt M10 x 40mm (FST-HB-M10X40)\n4. Hex Bolt M12 x 50mm HD (FST-HB-M12X50-HD)",
+      "top3_before_min_score": [
+        {
+          "id": "P-0009",
+          "name": "Hex Bolt M16 x 80mm",
+          "score": 0.775
+        },
+        {
+          "id": "P-0001",
+          "name": "Hex Bolt M12 x 50mm",
+          "score": 0.7645
+        },
+        {
+          "id": "P-0003",
+          "name": "Hex Bolt M10 x 40mm",
+          "score": 0.751
+        }
+      ]
+    },
+    {
+      "query": "hex bolt m12 50",
+      "status": "needs_clarification",
+      "message": "Which product do you mean?\n1. Hex Bolt M12 x 50mm (FST-HB-M12X50)\n2. Hex Bolt M12 x 50mm HD (FST-HB-M12X50-HD)\n3. Hex Nut M12 (FST-HN-M12)",
+      "top3_before_min_score": [
+        {
+          "id": "P-0001",
+          "name": "Hex Bolt M12 x 50mm",
+          "score": 0.7311
+        },
+        {
+          "id": "P-0002",
+          "name": "Hex Bolt M12 x 50mm HD",
+          "score": 0.7049
+        },
+        {
+          "id": "P-0004",
+          "name": "Hex Nut M12",
+          "score": 0.5968
+        }
+      ]
+    },
+    {
+      "query": "wd40",
+      "status": "no_results",
+      "message": "No product matched. Try the code printed on the item, or a shorter name. Categories include Adhesives & Sealants, Cables & Wiring, Circuit Protection, Electrical, Electricals.",
+      "top3_before_min_score": [
+        {
+          "id": "P-0055",
+          "name": "WD-40/400ML",
+          "score": 0.2975
+        },
+        {
+          "id": "P-0003",
+          "name": "Hex Bolt M10 x 40mm",
+          "score": 0.1167
+        },
+        {
+          "id": "P-0013",
+          "name": "Armoured Cable 4.0mm",
+          "score": 0.1167
+        }
+      ]
+    },
+    {
+      "query": "disposable hand protection",
+      "status": "no_results",
+      "message": "No product matched. Try the code printed on the item, or a shorter name. Categories include Adhesives & Sealants, Cables & Wiring, Circuit Protection, Electrical, Electricals.",
+      "top3_before_min_score": [
+        {
+          "id": "P-0029",
+          "name": "Surge Protection Device Type 2 40kA",
+          "score": 0.2435
+        }
+      ]
+    }
+  ]
+}

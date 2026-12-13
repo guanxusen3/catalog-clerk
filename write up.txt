@@ -1,0 +1,68 @@
+1. How your scoring formula works — the weights and thresholds you chose, why, and the trade-off you accepted. When would auto-select go wrong?
+
+In my programme, there is only one final score of the product, it will be calculated by 2 sides score (sementic and keyword ). Then will use the thresholds to decide final outputs.
+
+Scoring formula : (Sementic Score * 0.45) + (Keyword Score * 0.55) + 0.25 ( If code = query) + 0.15 ( If Sementic Score>=0.2 and Keyword Score >=0.5)
+
+Sementic Score(0~1) using TF-IDF to calculate COS Similarity between user query and name+code+description.
+Keyword Score(0~1) is the number of words appare both query and name+code devide total words in query. If all words of query inside name or code then set the score as 0.85, if all words of query same as name or code set 1.
+
+After getting the Score, the programme will rank all the product score. It will only select product final score >= 0.35. Meanwhile, if 1st rank product score >= 0.72 and higher than 2nd rank product score 0.12 then will only return the 1st product to user, otherwise will return top 5 ranked product to user for selection.
+
+During the test process, I tested 4 groups of weight : 0.35/0.65, 0.45/0.55, 0.55/0.45, 0.65/0.35 using queries.json. All the groups top 1 results same, 12 right over 20 queries. Inside of them got 8 times auto-select all correct. Extra add on score 0.15 and 0.25 not tested coz it is just bonus points for keywords same or both sementic + keyword got similarity.
+
+ For lowest score thresholds, I tested 0, 0.15, 0.25, 0.35, 0.45, 0.5. Only 0.35 or 0.45 not have the wrong product suggestion, so I choose 0.35.
+
+For auto-select it only check 2 things: is the socre >= 0.72 and is the highest one more than 2nd rank 0.12. For example,there are 2 product Hand Fan and Gloves, user want gloves, but said for hand, then the Hand Fan will get higer score coz of keywords socre higher.
+
+
+
+
+2. What you verified about CatalogService before building on it, and how. If you found something wrong with it, say what, and how you found it.
+
+I use verify_catalog.py check the given CatalogService and set 13 steps checking. It passed 12 only 1 failed. 12 passed checking include all_products(), list_categories(), get_product(), checking a not exist product, searching an empty string, searching code, get firest 2 then get third result of searching result, asking 0 product return will return empty list, trying async.
+
+The one not passed is searching hex bolt with category plumbing return is not plumbing. In the py file provided there is a problem of search. It selected product by category and save it in rows, but later the ''self._index.lookup(query)'' not use rows. It will still check all products.
+
+
+3. Your eval numbers — before and after, with the failing query names.
+
+I change Sementic and Keyword weight for eval before and after file. Result below:
+{
+  "label": "after",
+  "change": "semantic weight 0.45 -> 0.65; keyword weight 0.55 -> 0.35",
+  "weights": {
+    "semantic": 0.65,
+    "keyword": 0.35,
+    "exact_bonus": 0.25,
+    "both_bonus": 0.15,
+    "auto_threshold": 0.72,
+    "auto_margin": 0.12,
+    "min_score": 0.35
+  },
+  "hits": 12,
+  "total": 20,
+  "failing_queries": [
+    "wd40",
+    "elcb",
+    "hard hat with vents",
+    "rust loosener can",
+    "disposable hand protection",
+    "fluorescent worker jacket",
+    "spike arrestor for switchboard",
+    "dynabolt"
+  ],
+
+
+  4. What stops the agent calling add_to_shortlist with a product_id it invented rather than one that search actually returned? If nothing stops it, say so. We are more interested in whether you can see the hole than in whether you plugged it.
+
+
+''add_to_shortlist'' will stop inventing product id. When searching Category will save the returned product id to ''offered_ids''. If add to shortlist and the id not in ''offered_ids'', will not write in to shortlist. But if agent give 5 options, all of them will be saved to ''offered_ids'', so if user said want 1st one model could also add 2nd one to shortlist. Also the ''offered_ids'' not have the clear function, so if user ask several rounds will add all the suggested product in to the ''offered_ids''. Another problem is if user add a product not in ''offered_ids'' cannot be added.
+
+
+  5. One thing you would improve with more time.
+
+A: Trying to use Sentence Transformers (pre-trained or train it if possiable) because TF-IDF can only find same words but not synonyms. 
+B: Improve ''add_to_shortlist'', I will try to set the agent not put all retrun product into ''offered_ids''. Also, for now if user just want to add a product without any asking before, system will say cannot add, maybe can add function let agent confirm with user then can add product.
+
+  
